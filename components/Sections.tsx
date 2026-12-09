@@ -9,10 +9,10 @@ const PHONE_DISPLAY = "+91 98774 19210";
 const EMAIL = "astroanikita@gmail.com";
 
 const NAV_LINKS = [
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "About" },
-  { href: "#process", label: "Process" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/#services", label: "Services" },
+  { href: "/#about", label: "About" },
+  { href: "/#process", label: "Process" },
+  { href: "/#faq", label: "FAQ" },
 ];
 
 export function Nav() {
@@ -35,7 +35,7 @@ export function Nav() {
       }`}
     >
       <nav className="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
-        <a href="#top" className="flex items-center gap-2">
+        <a href="/#top" className="flex items-center gap-2">
           <span className="w-8 h-8 rounded-full bg-sun-grad flex items-center justify-center text-ink font-serif text-lg shadow-soft">
             ✦
           </span>
@@ -55,7 +55,7 @@ export function Nav() {
               <span className="absolute -bottom-1 left-0 right-0 h-px bg-sun-grad scale-x-0 group-hover:scale-x-100 transition-transform" />
             </a>
           ))}
-          <a href="#book" className="btn-sun !py-2.5 !px-5 text-sm">
+          <a href="/#book" className="btn-sun !py-2.5 !px-5 text-sm">
             Book a Session
           </a>
         </div>
@@ -96,7 +96,7 @@ export function Nav() {
               </a>
             ))}
             <a
-              href="#book"
+              href="/#book"
               onClick={() => setOpen(false)}
               className="btn-sun !py-3 text-center"
             >
@@ -130,10 +130,10 @@ export function Hero() {
             pressing questions.
           </p>
           <div className="flex flex-wrap gap-3">
-            <a href="#book" className="btn-sun">
+            <a href="/#book" className="btn-sun">
               Book a Consultation
             </a>
-            <a href="#services" className="btn-ghost">
+            <a href="/#services" className="btn-ghost">
               Explore Services
             </a>
           </div>
@@ -191,6 +191,7 @@ export function Services() {
   const items = [
     {
       title: "Astrology",
+      page: "/vedic-astrology",
       icon: "♈︎",
       desc:
         "A detailed Vedic chart reading covering career, relationships, health, and life timing — interpreted through classical Jyotish principles.",
@@ -203,6 +204,7 @@ export function Services() {
     },
     {
       title: "Numerology",
+      page: "/numerology",
       icon: "✦",
       desc:
         "Decode the patterns hidden in your name and birth date to understand your strengths, life path, and the energies shaping your decisions.",
@@ -243,9 +245,14 @@ export function Services() {
                   </li>
                 ))}
               </ul>
-              <a href="#book" className="text-sunDeep hover:underline text-sm font-medium">
-                Book a session →
-              </a>
+              <div className="flex flex-wrap gap-x-5 gap-y-2">
+                <a href="/#book" className="text-sunDeep hover:underline text-sm font-medium">
+                  Book a session →
+                </a>
+                <a href={it.page} className="text-inkSoft hover:text-ink hover:underline text-sm">
+                  Learn more about {it.title.toLowerCase()}
+                </a>
+              </div>
             </article>
           ))}
         </div>
@@ -259,7 +266,7 @@ export function Services() {
               60 min · <span className="text-sun-grad">₹ 3,280</span>
             </p>
           </div>
-          <a href="#book" className="btn-sun whitespace-nowrap">Book Now</a>
+          <a href="/#book" className="btn-sun whitespace-nowrap">Book Now</a>
         </div>
       </div>
     </section>
@@ -479,7 +486,7 @@ export function Footer() {
               </li>
             ))}
             <li>
-              <a href="#book" className="text-inkSoft hover:text-ink">Book a session</a>
+              <a href="/#book" className="text-inkSoft hover:text-ink">Book a session</a>
             </li>
           </ul>
         </div>
