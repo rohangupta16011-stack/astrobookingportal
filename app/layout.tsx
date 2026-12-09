@@ -22,9 +22,10 @@ const sans = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://astroanikita.in"),
+  alternates: { canonical: "/" },
   title: "Astro Anikita — Vedic Astrology & Numerology Consultations",
   description:
-    "Trusted Vedic astrology and numerology consultations with Anikita. Personal readings rooted in classical Jyotish — guiding you through career, relationships, and life's most pressing questions.",
+    "Vedic astrology and numerology consultations with Anikita, online on Google Meet in Hindi or English: kundli, dasha timing, career, marriage and name guidance.",
   keywords: [
     "astrology",
     "numerology",

@@ -1,12 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import Razorpay from "razorpay";
+import { PRICES } from "@/lib/site-data";
 
 export const runtime = "nodejs";
 
-const PRICES: Record<string, number> = {
-  "30 minutes": 1640,
-  "60 minutes": 3280,
-};
 
 export async function POST(req: NextRequest) {
   const keyId = process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID;

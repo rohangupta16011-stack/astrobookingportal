@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo, useEffect } from "react";
+import { PRICES } from "@/lib/site-data";
 import {
   GlassCard,
   Field,
@@ -64,10 +65,6 @@ const STEPS = [
   { label: "Payment & slot" },
 ];
 
-export const PRICES: Record<string, number> = {
-  "30 minutes": 1640,
-  "60 minutes": 3280,
-};
 
 const today = () => {
   const d = new Date();
